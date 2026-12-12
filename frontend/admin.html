@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Janaseva AI - Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <header class="header">
+        <h2>Janaseva <span>AI</span></h2>
+        <p>Public Grievance Admin Dashboard</p>
+    </header>
+
+    <main class="container">
+
+        <h1>Admin Dashboard</h1>
+        <p class="subtitle">Monitor and manage citizen complaints.</p>
+
+        <!-- Dashboard Statistics -->
+        <section class="stats">
+
+            <div class="card">
+                <h3>Total Complaints</h3>
+                <p id="totalCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Submitted</h3>
+                <p id="submittedCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>In Progress</h3>
+                <p id="progressCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Resolved</h3>
+                <p id="resolvedCount">0</p>
+            </div>
+
+        </section>
+
+        <!-- All Complaints -->
+        <section class="complaints-section">
+
+            <h2>All Citizen Complaints</h2>
+
+            <!-- Search and Filter -->
+            <div class="filter-container">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search by Complaint ID or Citizen Name"
+                >
+
+                <select id="categoryFilter">
+                    <option value="">All Categories</option>
+                    <option value="Road">Road</option>
+                    <option value="Water">Water</option>
+                    <option value="Garbage">Garbage</option>
+                    <option value="Streetlight">Streetlight</option>
+                    <option value="Drainage">Drainage</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <select id="statusFilter">
+                    <option value="">All Statuses</option>
+                    <option value="Submitted">Submitted</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Resolved">Resolved</option>
+                </select>
+
+                <button id="refreshBtn">Refresh Complaints</button>
+
+            </div>
+
+            <!-- Complaints Table -->
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Complaint ID</th>
+                            <th>Name</th>
+                            <th>Citizen Selected Category</th>
+                            <th>AI Suggested Category</th>
+                            <th>Location</th>
+                            <th>Department</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="complaintsTable">
+                        <tr>
+                            <td colspan="8">Loading complaints...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="dashboardMessage"></p>
+
+        </section>
+
+    </main>
+
+    <!-- Complaint Details Popup -->
+    <div id="detailsModal" class="modal" hidden>
+        <div class="modal-content">
+
+            <button type="button" id="closeModal" class="close-btn">
+                &times;
+            </button>
+
+            <h2>Complaint Details</h2>
+
+            <div class="details-list">
+
+                <p><strong>Complaint ID:</strong>
+                    <span id="detailId"></span>
+                </p>
+
+                <p><strong>Citizen Name:</strong>
+                    <span id="detailName"></span>
+                </p>
+
+                <p><strong>Selected Category:</strong>
+                    <span id="detailSelectedCategory"></span>
+                </p>
+
+                <p><strong>AI Suggested Category:</strong>
+                    <span id="detailAiCategory"></span>
+                </p>
+
+                <p><strong>Description:</strong></p>
+                <p id="detailDescription"></p>
+
+                <p><strong>Location:</strong>
+                    <span id="detailLocation"></span>
+                </p>
+
+                <p><strong>Department:</strong>
+                    <span id="detailDepartment"></span>
+                </p>
+
+                <p><strong>Status:</strong>
+                    <span id="detailStatus"></span>
+                </p>
+
+            </div>
+
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+
+</body>
+</html>

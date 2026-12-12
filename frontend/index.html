@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Janaseva AI - Public Grievance System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Janaseva <span>AI</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#report">Report Issue</a>
+            <a href="#track">Track Complaint</a>
+        </nav>
+
+        <button class="login-btn">Login</button>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">SMARTER INDIA, BETTER GOVERNANCE</p>
+
+            <h1>Your Voice.<br>
+                Your City.<br>
+                <span>Your Change.</span>
+            </h1>
+
+            <p>
+                Report public problems, connect with the right
+                department and track your complaints easily.
+                Let's build a better community together.
+            </p>
+
+            <a href="#report" class="main-btn">Report a Problem</a>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>How Janaseva AI Works</h2>
+        <p class="section-text">
+            A simple and smart way to report public problems.
+        </p>
+
+        <div class="steps">
+            <div class="step">
+                <h3>01. Report</h3>
+                <p>Submit your civic complaint with details and location.</p>
+            </div>
+
+            <div class="step">
+                <h3>02. AI Analysis</h3>
+                <p>AI identifies the complaint type and suggests a department.</p>
+            </div>
+
+            <div class="step">
+                <h3>03. Track</h3>
+                <p>Follow your complaint status until it is resolved.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="report" id="report">
+        <h2>Report a Public Issue</h2>
+        <p>Help us make your community better.</p>
+
+        <form id="complaintForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+
+            <select id="category" required>
+                <option value="">Select Issue Category</option>
+                <option value="Road">Damaged Roads</option>
+                <option value="Water">Water Shortage</option>
+                <option value="Garbage">Garbage Problems</option>
+                <option value="Streetlight">Streetlight Issues</option>
+                <option value="Drainage">Drainage Problems</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <textarea id="description"
+                placeholder="Describe your problem..."
+                required></textarea>
+
+            <input type="text" id="location"
+                placeholder="Enter your location" required>
+
+            <button type="submit" class="main-btn">
+                Submit Complaint
+            </button>
+        </form>
+    </section>
+
+    <section class="track" id="track">
+        <h2>Track Your Complaint</h2>
+        <p>Enter your complaint ID to check its status.</p>
+
+        <div class="track-box">
+            <input type="text" placeholder="Enter Complaint ID">
+            <button class="main-btn">Track</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Janaseva AI | Technology for Public Good</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
