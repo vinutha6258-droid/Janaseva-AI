@@ -1,5 +1,5 @@
 
-const API_URL = "http://127.0.0.1:5000/api/complaints";
+const API_URL = "https://janaseva-ai-8cwd.onrender.com/api/complaints";
 
 const complaintForm = document.getElementById("complaintForm");
 
