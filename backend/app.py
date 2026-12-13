@@ -280,7 +280,9 @@ def update_complaint_status(complaint_id):
     })
 
 
-# Start application
+# Initialize database
+create_table()
+
+# Start application locally
 if __name__ == "__main__":
-    create_table()
-    app.run(debug=True)
+    app.run(debug=False)
